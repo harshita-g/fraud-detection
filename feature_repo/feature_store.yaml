@@ -1,0 +1,16 @@
+# project: feature_repo
+# registry: /path/to/registry.db
+# provider: local
+# online_store:
+#     path: /path/to/online_store.db
+# entity_key_serialization_version: 2
+# feature_repo/feature_store.yaml
+project: fraud_detection
+registry: ../data/registry.db
+provider: local
+online_store:
+  type: sqlite
+  path: ../data/online_store.db
+offline_store:
+  type: file
+entity_key_serialization_version: 3

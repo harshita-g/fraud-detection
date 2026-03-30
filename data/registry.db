@@ -1,0 +1,23 @@
+
+F
+&
+__dummy"
+__dummy_idJfraud_detection
+ŸñªÎğøùşŸñªÎğøùş
+¤
+ƒ
+merchant_categoryHMerchant category for the transaction (for example, 'online', 'grocery')"merchant_categoryJfraud_detection
+ŸñªÎğøùşŸñªÎğøùş1"$bb393dde-c8d6-4a7f-9f5a-963e19a019e7*ôªÎ¨Ôî²2Ä
+£
+merchant_statsfraud_detectionmerchant_category"*
+
+avg_amount"Average transaction amount"-
+transaction_count"Number of transactions"%
+
+fraud_rate"Historical fraud rate2€õ$:event_timestampZ=;C:\Users\harsh\ml-end-to-end\data\merchant_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢merchant_stats_source@R+Aggregated statistics per merchant categoryb
+merchant_category
+ôªÎ¨Ôî²ôªÎ¨Ôî²R–
+“
+,feast.infra.online_stores.sqlite.SqliteTable"c
+AC:\Users\harsh\ml-end-to-end\feature_repo\..\data\online_store.dbfraud_detection_merchant_statsb°event_timestampZ=;C:\Users\harsh\ml-end-to-end\data\merchant_features.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢merchant_stats_sourceªfraud_detectionz7
+fraud_detection$c18cb259-2f65-47e1-9852-f3f2d4c41c44
